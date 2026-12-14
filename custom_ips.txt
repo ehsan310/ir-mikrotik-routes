@@ -31,6 +31,7 @@
 94.183.194.0/24    # AE: PenguCloud
 94.183.207.0/24    # AE: MAHANCLOUD
 94.183.210.0/23    # AE: Aryananet, DyarWeb
+94.183.214.0/24    # AE: mrserver
 94.183.215.0/24    # AE: PingBaz_Network_ltd
 94.183.216.0/24    # AE: PenguCloud
 94.183.223.0/24    # AE: Rastacloud
