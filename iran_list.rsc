@@ -1,4 +1,4 @@
-# Generated on Wed Dec 16 13:12:26 UTC 2026
+# Generated on Thu Dec 17 08:04:30 UTC 2026
 /ip firewall address-list remove [find list="IRAN_IPS"]
 /ip firewall address-list add list=IRAN_IPS address=2.57.3.0/24
 /ip firewall address-list add list=IRAN_IPS address=2.144.0.0/14
@@ -144,6 +144,7 @@
 /ip firewall address-list add list=IRAN_IPS address=45.9.144.0/22
 /ip firewall address-list add list=IRAN_IPS address=45.9.252.0/22
 /ip firewall address-list add list=IRAN_IPS address=45.11.184.0/22
+/ip firewall address-list add list=IRAN_IPS address=45.13.77.0/24
 /ip firewall address-list add list=IRAN_IPS address=45.15.200.0/22
 /ip firewall address-list add list=IRAN_IPS address=45.15.248.0/22
 /ip firewall address-list add list=IRAN_IPS address=45.80.84.0/24
